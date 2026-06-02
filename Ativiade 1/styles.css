@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+body {
+    background-color: #f4f4f4;
+    min-height: 100vh;
+}
+
+.container {
+    display:grid;
+    width: 100% ;
+    height: 100vh;
+
+    grid-template-columns: 220px 1fr;
+    grid-template-rows: 80px 1fr 70px;
+    grid-template-areas: "header header" "menu conteudo" "footer footer";
+
+}
+
+.header {
+    grid-area: header;
+    background-color: #290563;
+    color: white;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.menu {
+    grid-area:menu ;
+    background: linear-gradient(to bottom, #22004e, #013081)
+}
+
+.menu ul {
+    list-style: none;
+}
+
+.menu li {
+    margin-bottom:20px ;
+
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.menu a:hover {
+    color: #dcdcdc;
+}
+
+.conteudo {
+    grid-area: conteudo;
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 15px;
+    background-color: white;
+    padding: 15px;
+}
+
+.destaque {
+    background-color: #5e7cdf;
+    color: white;
+    padding: 20px;
+    grid-column: span 2;
+    grid-row: span 2;
+    border-radius: 5px;
+
+}
+
+.destaque h2 {
+    margin-bottom: 15px;
+}
+
+.card {
+    background-color: #69ade4;
+    padding: 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.footer {
+    grid-area: footer;
+    background-color: #180a66;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
